@@ -2,7 +2,7 @@
 
 **六组最终都通过了 726 项检查。Sol 6.2 的两档都在首版通过六题，并列第一。** 其余四组各补交一题，并列第三。
 
-[总排名短片 · 02:04](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/releases/download/benchmark-2026-12-15/00-ranking.mp4) · [全部新片与字幕](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/releases/tag/benchmark-2026-12-15) · [排名长图](ranking.png) · [36 行明细 CSV](results.csv) · [返回题目](../README.md)
+[总排名短片 · 02:03](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/releases/download/benchmark-2026-12-15/00-ranking.mp4) · [全部新片与字幕](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/releases/tag/benchmark-2026-12-15) · [排名长图](ranking.png) · [36 行明细 CSV](results.csv) · [返回题目](../README.md)
 
 ## 分差来自哪两题
 
