@@ -1,5 +1,9 @@
 # DeepSeek 1214 · 六道 Python 工程挑战
 
+> [只下载原始题包](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/archive/dc1bba103f7b0f186862b0093dd05789ceff0bc9.zip) · [赛后查看六组成绩与逐题报告](results/README.md) · [六期视频与字幕](https://github.com/nibushiyigeren123-bot/deepseek-1214-challenge/releases/tag/benchmark-2026-12-15)
+>
+> 想先挑战的读者可以直接从下方选题。赛后报告和视频含解题思路与反例。
+
 前三题从接口开始实现，后三题接手已有代码，修复行为偏差或降低资源消耗。点击题名查看完整契约、示例和规模限制。
 
 | 题号 | 题目 | 挑战 |
